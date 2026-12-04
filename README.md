@@ -24,6 +24,6 @@ Software Developer with a track record of building scalable, high-availability w
 
 
 ### 📫 Professional Links
-- **Portfolio**: [yeshwanth.online](https://yeshwanth.online)
+- **Portfolio**: [yeshwanth.net](https://yeshwanth.net)
 - **LinkedIn**: [linkedin.com/in/yeshwanth-kr](https://linkedin.com/in/yeshwanth-kr)
 - **Stack Overflow**: [stackoverflow.com/users/23272477/yeshwanth-krishna](https://stackoverflow.com/users/23272477/yeshwanth-krishna)
